@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อ | IT Portfolio</title>
+    <link rel="stylesheet" href="Style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Dev<span>Portfolio</span></div>
+        <ul class="nav-links">
+            <li><a href="Home.html">หน้าแรก</a></li>
+            <li><a href="Skill.html">ทักษะ</a></li>
+            <li><a href="Contact.html" class="active">ติดต่อ</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="contact-wrapper">
+            <div class="contact-info dark-section">
+                <h2>ช่องทางการ<span class="highlight">ติดต่อ</span></h2>
+                <p>หากคุณสนใจร่วมงานหรือมีโปรเจกต์ที่อยากให้ผมช่วยเหลือ สามารถติดต่อเข้ามาได้เลยครับ!</p>
+                <div class="info-items">
+                    <div class="info-item">
+                        <strong>อีเมล:</strong> hello@devportfolio.com
+                    </div>
+                    <div class="info-item">
+                        <strong>เบอร์โทรศัพท์:</strong> 080-123-4567
+                    </div>
+                    <div class="info-item">
+                        <strong>GitHub:</strong> github.com/yourprofile
+                    </div>
+                    <div class="info-item">
+                        <strong>LinkedIn:</strong> linkedin.com/in/yourprofile
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-container light-section">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">ชื่อ - นามสกุล</label>
+                        <input type="text" id="name" placeholder="กรอกชื่อของคุณ" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">อีเมล</label>
+                        <input type="email" id="email" placeholder="example@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">ข้อความ</label>
+                        <textarea id="message" rows="5" placeholder="รายละเอียดที่ต้องการติดต่อ..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">ส่งข้อความ</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DevPortfolio. All rights reserved.</p>
+    </footer>
+</body>
+</html>
